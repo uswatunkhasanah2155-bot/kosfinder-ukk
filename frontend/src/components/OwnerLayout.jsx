@@ -8,7 +8,6 @@ import {
   ClipboardList,
   Star,
   FileSpreadsheet,
-  UserRound,
   LogOut,
   Menu,
   X,
@@ -25,7 +24,6 @@ const menuOwner = [
   { label: 'Booking Masuk', to: '/owner/booking', icon: ClipboardList },
   { label: 'Review', to: '/owner/review', icon: Star },
   { label: 'Ekspor Data', to: '/owner/ekspor', icon: FileSpreadsheet },
-  { label: 'Profil Saya', to: '/owner/profil', icon: UserRound },
 ];
 
 export default function OwnerLayout() {

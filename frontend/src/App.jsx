@@ -24,7 +24,6 @@ import Kamar from './pages/owner/Kamar';
 import BookingMasuk from './pages/owner/BookingMasuk';
 import Review from './pages/owner/Review';
 import EksporData from './pages/owner/EksporData';
-import Profil from './pages/owner/Profil';
 
 export default function App() {
   return (
@@ -55,7 +54,6 @@ export default function App() {
               <Route path="booking" element={<BookingMasuk />} />
               <Route path="review" element={<Review />} />
               <Route path="ekspor" element={<EksporData />} />
-              <Route path="profil" element={<Profil />} />
             </Route>
           </Route>
 
